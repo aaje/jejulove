@@ -1,6 +1,6 @@
 # Example Project
 
-Muse가 만든 예시 프로젝트입니다.
+aiaajeje가 만든 예시 프로젝트입니다.
 
 ## 실행
 
